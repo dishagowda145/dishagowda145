@@ -207,7 +207,7 @@ I'm actively exploring opportunities across AI Engineering, Data Analytics, Stra
 
 I'm interested in combining technical knowledge, analytical thinking and business understanding to build useful solutions and contribute to meaningful projects.
 
-📧 Email: "dishagowda154@gmail.com" (mailto:dishagowda154@gmail.com)
+📧 Email: "dishagowda145@gmail.com" (mailto:dishagowda145@gmail.com)
 
 💼 LinkedIn: "Disha A" (https://www.linkedin.com/in/disha-a-85b92934b/)
 
